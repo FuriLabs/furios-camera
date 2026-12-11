@@ -35,9 +35,8 @@ FileManager::~FileManager() {
 void FileManager::createDirectory(const QString &path) {
     QDir dir;
 
-    QString homePath = QStandardPaths::writableLocation(QStandardPaths::HomeLocation);
-    if (!dir.exists(homePath + path)) {
-        dir.mkpath(homePath + path);
+    if (!dir.exists(path)) {
+        dir.mkpath(path);
     }
 }
 

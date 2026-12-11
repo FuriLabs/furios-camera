@@ -131,8 +131,8 @@ void AppController::initializeSettings()
 void AppController::createDirectories()
 {
     if (m_fileManager) {
-        m_fileManager->createDirectory(QString("/Pictures/furios-camera"));
-        m_fileManager->createDirectory(QString("/Videos/furios-camera"));
+        m_fileManager->createDirectory(QStandardPaths::writableLocation(QStandardPaths::PicturesLocation) + QString("/furios-camera"));
+        m_fileManager->createDirectory(QStandardPaths::writableLocation(QStandardPaths::MoviesLocation) + QString("/furios-camera"));
     }
 }
 
